@@ -115,38 +115,38 @@
 
 <!-- Right Data Column -->
 <text x="396" y="54" font-size="14" font-weight="700" letter-spacing="2" class="tk-muted">ANTIGRAVITY · MILESTOKENS</text>
-<text x="852" y="54" text-anchor="end" font-size="12" class="tk-muted">2026-12-08 UTC</text>
+<text x="852" y="54" text-anchor="end" font-size="12" class="tk-muted">2026-12-09 UTC</text>
 <rect x="396" y="66" width="456" height="3" class="tk-rule"/>
 
 <!-- Big Total & Equivalent Value -->
-<text x="396" y="132" font-size="56" font-weight="800" class="tk-ink">728.5M</text>
+<text x="396" y="132" font-size="56" font-weight="800" class="tk-ink">746.6M</text>
 <text x="396" y="156" font-size="13" font-weight="600" letter-spacing="1.5" class="tk-muted">TOTAL TOKENS BURNED</text>
 
 <rect x="698" y="84" width="154" height="72" class="tk-tile"/>
 <rect x="698" y="84" width="154" height="4" class="tk-bar"/>
-<text x="775" y="122" text-anchor="middle" font-size="30" font-weight="800" class="tk-bar">$182</text>
+<text x="775" y="122" text-anchor="middle" font-size="30" font-weight="800" class="tk-bar">$187</text>
 <text x="775" y="144" text-anchor="middle" font-size="11" font-weight="700" letter-spacing="1" class="tk-muted">API EQUIVALENT</text>
 
 <!-- 4 Metric Tiles -->
 <rect x="396" y="176" width="218" height="78" class="tk-tile"/>
 <rect x="396" y="176" width="6" height="78" class="tk-gemini"/>
 <text x="416" y="204" font-size="12" font-weight="700" letter-spacing="1" class="tk-muted">INPUT</text>
-<text x="416" y="238" font-size="28" font-weight="800" class="tk-ink">42.3M</text>
+<text x="416" y="238" font-size="28" font-weight="800" class="tk-ink">44.8M</text>
 
 <rect x="634" y="176" width="218" height="78" class="tk-tile"/>
 <rect x="634" y="176" width="6" height="78" class="tk-bar"/>
 <text x="654" y="204" font-size="12" font-weight="700" letter-spacing="1" class="tk-muted">CACHE READ</text>
-<text x="654" y="238" font-size="28" font-weight="800" class="tk-ink">683.9M</text>
+<text x="654" y="238" font-size="28" font-weight="800" class="tk-ink">699.5M</text>
 
 <rect x="396" y="270" width="218" height="78" class="tk-tile"/>
 <rect x="396" y="270" width="6" height="78" class="tk-claude"/>
 <text x="416" y="298" font-size="12" font-weight="700" letter-spacing="1" class="tk-muted">OUTPUT</text>
-<text x="416" y="332" font-size="28" font-weight="800" class="tk-ink">2.3M</text>
+<text x="416" y="332" font-size="28" font-weight="800" class="tk-ink">2.4M</text>
 
 <rect x="634" y="270" width="218" height="78" class="tk-tile"/>
 <rect x="634" y="270" width="6" height="78" class="tk-other"/>
 <text x="654" y="298" font-size="12" font-weight="700" letter-spacing="1" class="tk-muted">CALLS / DAYS</text>
-<text x="654" y="332" font-size="26" font-weight="800" class="tk-ink">3,537 / 20d</text>
+<text x="654" y="332" font-size="26" font-weight="800" class="tk-ink">3,597 / 21d</text>
 
 <!-- Model Distribution Bar -->
 <text x="396" y="376" font-size="12" font-weight="700" letter-spacing="1" class="tk-muted">MODEL MIX</text>
